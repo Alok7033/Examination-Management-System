@@ -1,0 +1,14 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,sans-serif;background-image: url("../Image/Exam2.webp"); background-size:cover;background-repeat: no-repeat;color:#0f172a}
+.container{max-width:1000px;margin:0 auto;padding:16px}
+.topbar{background:#0ea5e9;color:#fff}
+.topbar .brand{font-weight:700}
+.nav a{color:#ffffffd6;margin-right:12px;text-decoration:none}
+.card{/*border:1px solid #e2e8f0;*/border-radius:8px;padding:16px;margin:16px 0}
+.input{width:100%;padding:10px;border:1px solid #cbd5e1;margin-top: 20px;border-radius:6px}
+.button{background:#0ea5e9;color:#fff;margin-top: 20px;border:none;border-radius:6px;padding:10px 14px;cursor:pointer}
+.button.secondary{background:#64748b}
+.flex{display:flex}.between{justify-content:space-between}.center{justify-content:center}.col{flex-direction:column}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{border:1px solid #e2e8f0;padding:8px;text-align:left}
+.badge{display:inline-block;background:#e2e8f0;padding:4px 8px;border-radius:999px;font-size:12px}
+.power{font-weight: 900;color: brown;}
